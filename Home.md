@@ -3,12 +3,10 @@
    	 <p><b> k-cluster or densest subgraph problem instances </b></p>
 
 </div>
-
-<div align="left">
-
+<blockquote> 
     <hr width="100%">
-
-      <p><a href="#Description"> Problem 
+<div >
+     <p><a href="#Description"> Problem 
         Description</a> </p>
       <p><a href="#Format">Files format</a> </p> 
     <p><a href="#References">A few references where these instances are used</a> </p>
