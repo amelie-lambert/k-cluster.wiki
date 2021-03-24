@@ -5,7 +5,7 @@
 </div>
 
 <div align="left">
-<blockquote> 
+
     <hr width="100%">
 
       <p><a href="#Description"> Problem 
